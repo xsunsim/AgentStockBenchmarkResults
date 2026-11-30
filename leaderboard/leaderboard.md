@@ -2,20 +2,20 @@
 
 ```
                                     strategy_id  sharpe  cumulative_pnl  max_drawdown  win_rate  avg_daily_pnl  n_days
-  20260517__Anthropic__Sonnet4_6__LinearNeutral   2.267        10556.72      -3994.17     0.575          65.98     160
-    20260517__Anthropic__Opus4_6__LinearNeutral   1.606         6451.48      -3919.22     0.550          40.32     160
-            20260517__OpenAI__O3__LinearNeutral   1.459         5521.47      -3937.21     0.556          34.51     160
-  20260517__Google__Gemini2_5Pro__LinearNeutral   1.154         4394.25      -3501.02     0.531          27.46     160
-        20260517__OpenAI__GPT5_4__LinearNeutral   1.074         3682.15      -4884.68     0.544          23.01     160
-  20260517__Google__Gemini3_1Pro__LinearNeutral   0.842         3918.46      -5321.26     0.525          24.49     160
-  20260517__Google__Gemini3Flash__LinearNeutral   0.835         3317.58      -3786.74     0.519          20.73     160
-20260517__Google__Gemini2_5Flash__LinearNeutral   0.749         3220.18      -4887.78     0.531          20.13     160
-        20260517__OpenAI__GPT5_5__LinearNeutral   0.663         2460.20      -4973.32     0.575          15.38     160
-   20260517__OpenAI__GPT5_4_mini__LinearNeutral   0.567         1591.15      -3458.37     0.531           9.94     160
-  20260517__OpenAI__GPT5_3_Codex__LinearNeutral   0.336         1247.43      -4241.04     0.506           7.80     160
-    20260517__Anthropic__Opus4_8__LinearNeutral   0.277         1132.61      -6470.49     0.537           7.08     160
-         20260517__OpenAI__GPT4o__LinearNeutral  -0.039         -138.77      -5045.02     0.581          -0.87     160
-    20260517__Anthropic__Opus4_7__LinearNeutral  -0.309        -1277.95      -5835.96     0.500          -7.99     160
-       20260517__OpenAI__O4_mini__LinearNeutral  -0.420        -1560.68      -5093.18     0.537          -9.75     160
-   20260517__Anthropic__Haiku4_5__LinearNeutral  -0.570        -2260.06      -7037.73     0.494         -14.13     160
+  20260517__Anthropic__Sonnet4_6__LinearNeutral   2.430        11468.10      -3994.17     0.578          71.23     161
+    20260517__Anthropic__Opus4_6__LinearNeutral   1.728         6999.59      -3919.22     0.553          43.48     161
+            20260517__OpenAI__O3__LinearNeutral   1.634         6273.19      -3937.21     0.559          38.96     161
+  20260517__Google__Gemini2_5Pro__LinearNeutral   1.191         4552.21      -3501.02     0.534          28.27     161
+        20260517__OpenAI__GPT5_4__LinearNeutral   1.065         3663.17      -4884.68     0.540          22.75     161
+  20260517__Google__Gemini3_1Pro__LinearNeutral   1.011         4766.97      -5321.26     0.528          29.61     161
+  20260517__Google__Gemini3Flash__LinearNeutral   0.892         3556.46      -3786.74     0.522          22.09     161
+20260517__Google__Gemini2_5Flash__LinearNeutral   0.880         3818.02      -4887.78     0.534          23.71     161
+        20260517__OpenAI__GPT5_5__LinearNeutral   0.783         2927.11      -4973.32     0.578          18.18     161
+   20260517__OpenAI__GPT5_4_mini__LinearNeutral   0.541         1522.59      -3458.37     0.528           9.46     161
+    20260517__Anthropic__Opus4_8__LinearNeutral   0.394         1619.46      -6470.49     0.540          10.06     161
+  20260517__OpenAI__GPT5_3_Codex__LinearNeutral   0.141          532.62      -4241.04     0.503           3.31     161
+         20260517__OpenAI__GPT4o__LinearNeutral  -0.036         -129.39      -5045.02     0.584          -0.80     161
+    20260517__Anthropic__Opus4_7__LinearNeutral  -0.252        -1046.69      -5835.96     0.503          -6.50     161
+       20260517__OpenAI__O4_mini__LinearNeutral  -0.496        -1854.28      -5093.18     0.534         -11.52     161
+   20260517__Anthropic__Haiku4_5__LinearNeutral  -0.735        -2949.14      -7037.73     0.491         -18.32     161
 ```
