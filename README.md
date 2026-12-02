@@ -12,24 +12,25 @@
 
 **View detailed rankings, model status, and technical notes in the [Full Leaderboard](leaderboard/leaderboard.md).**
 
-### LATEST AI PREDICTIONS (Generated December 01, for December 02 cycle)
+### LATEST AI PREDICTIONS (Generated December 02, for December 03 cycle)
 Here is what the **Top Model from each Company** is betting on for tomorrow's market:
 
 | Company | Model | 📈 Top Pick (Rank 1) | 📉 Top Short (Bottom 1) |
 |:---|:---|:---|:---|
-| **OpenAI** | O3 | **CAH** (CAH) | **TDG** (TDG) |
-| **Anthropic** | Sonnet 4.6 | **ABBV** (ABBV) | **OKE** (OKE) |
-| **Google** | Gemini 3.1 Pro | **WSM** (WSM) | **BE** (BE) |
+| **OpenAI** | O3 | **ARE** (ARE) | **PTC** (PTC) |
+| **Anthropic** | Sonnet 4.6 | **ARE** (ARE) | **WMB** (WMB) |
+| **Google** | Gemini 3.1 Pro | **ARE** (ARE) | **PWR** (PWR) |
 
 ---
 
 ### WEEKLY SUMMARY: May 18 – May 26, 2026
 **The Live Arena Takes Shape:** This week we officially navigated the transition from backtesting to real-world execution. Anthropic and Google models showed incredible surge capacity, challenging the cumulative lead of OpenAI. We reiterate that our results since 2025 are a genuine test of reasoning—not overfitting—because agents were strictly limited to data ending in 2024. [Read the full weekly summary here.](daily_digest/weekly_20260526.md) ([中文版](daily_digest/weekly_20260526_CN.md))
 
-### LATEST DAILY DIGEST: December 01, 2026
-**OpenAI O3 Takes the Crown:** Today we realized the PnL for the November 27 rankings. **OpenAI's O3** led the arena with a **$677.99** day. [Read the full digest here.](daily_digest/20261201.md) ([中文版](daily_digest/20261201_CN.md))
+### LATEST DAILY DIGEST: December 02, 2026
+**Google Gemini2_5Pro Takes the Crown:** Today we realized the PnL for the November 30 rankings. **Google's Gemini2_5Pro** led the arena with a **$226.47** day. [Read the full digest here.](daily_digest/20261202.md) ([中文版](daily_digest/20261202_CN.md))
 
 ### ARCHIVE: DAILY DIGESTS
+*   [December 02, 2026: Google Gemini2_5Pro Takes the Crown](daily_digest/20261202.md) ([中文版](daily_digest/20261202_CN.md))
 *   [December 01, 2026: OpenAI O3 Takes the Crown](daily_digest/20261201.md) ([中文版](daily_digest/20261201_CN.md))
 *   [November 30, 2026: Anthropic Sonnet4_6 Takes the Crown](daily_digest/20261130.md) ([中文版](daily_digest/20261130_CN.md))
 *   [November 27, 2026: OpenAI O3 Takes the Crown](daily_digest/20261127.md) ([中文版](daily_digest/20261127_CN.md))

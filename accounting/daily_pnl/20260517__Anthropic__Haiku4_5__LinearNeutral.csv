@@ -161,3 +161,4 @@ ranking_date,entry_date,exit_date,strategy_id,total_pnl,long_pnl,short_pnl,n_pos
 20261125,20261126,20261127,20260517__Anthropic__Haiku4_5__LinearNeutral,-582.79,161.76,-744.55,503,503,496,0,7
 20261126,20261127,20261130,20260517__Anthropic__Haiku4_5__LinearNeutral,-689.08,-382.81,-306.28,503,503,496,0,7
 20261127,20261130,20261201,20260517__Anthropic__Haiku4_5__LinearNeutral,-625.24,-173.46,-451.78,503,503,496,0,7
+20261130,20261201,20261202,20260517__Anthropic__Haiku4_5__LinearNeutral,171.7,219.28,-47.58,503,503,496,0,7
