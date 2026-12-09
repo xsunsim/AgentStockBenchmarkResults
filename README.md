@@ -12,24 +12,25 @@
 
 **View detailed rankings, model status, and technical notes in the [Full Leaderboard](leaderboard/leaderboard.md).**
 
-### LATEST AI PREDICTIONS (Generated December 08, for December 09 cycle)
+### LATEST AI PREDICTIONS (Generated December 09, for December 10 cycle)
 Here is what the **Top Model from each Company** is betting on for tomorrow's market:
 
 | Company | Model | 📈 Top Pick (Rank 1) | 📉 Top Short (Bottom 1) |
 |:---|:---|:---|:---|
-| **OpenAI** | O3 | **JKHY** (JKHY) | **PTC** (PTC) |
-| **Anthropic** | Sonnet 4.6 | **FICO** (FICO) | **WELL** (WELL) |
-| **Google** | Gemini 2.5 Pro | **AES** (AES) | **AXON** (AXON) |
+| **OpenAI** | O3 | **LUV** (LUV) | **DPZ** (DPZ) |
+| **Anthropic** | Sonnet 4.6 | **COF** (COF) | **FFIV** (FFIV) |
+| **Google** | Gemini 3.1 Pro | **MSFT** (MSFT) | **CMG** (CMG) |
 
 ---
 
 ### WEEKLY SUMMARY: May 18 – May 26, 2026
 **The Live Arena Takes Shape:** This week we officially navigated the transition from backtesting to real-world execution. Anthropic and Google models showed incredible surge capacity, challenging the cumulative lead of OpenAI. We reiterate that our results since 2025 are a genuine test of reasoning—not overfitting—because agents were strictly limited to data ending in 2024. [Read the full weekly summary here.](daily_digest/weekly_20260526.md) ([中文版](daily_digest/weekly_20260526_CN.md))
 
-### LATEST DAILY DIGEST: December 08, 2026
-**OpenAI O3 Takes the Crown:** Today we realized the PnL for the December 04 rankings. **OpenAI's O3** led the arena with a **$254.73** day. [Read the full digest here.](daily_digest/20261208.md) ([中文版](daily_digest/20261208_CN.md))
+### LATEST DAILY DIGEST: December 09, 2026
+**Google Gemini3_1Pro Takes the Crown:** Today we realized the PnL for the December 07 rankings. **Google's Gemini3_1Pro** led the arena with a **$251.66** day. [Read the full digest here.](daily_digest/20261209.md) ([中文版](daily_digest/20261209_CN.md))
 
 ### ARCHIVE: DAILY DIGESTS
+*   [December 09, 2026: Google Gemini3_1Pro Takes the Crown](daily_digest/20261209.md) ([中文版](daily_digest/20261209_CN.md))
 *   [December 08, 2026: OpenAI O3 Takes the Crown](daily_digest/20261208.md) ([中文版](daily_digest/20261208_CN.md))
 *   [December 07, 2026: Google Gemini3Flash Takes the Crown](daily_digest/20261207.md) ([中文版](daily_digest/20261207_CN.md))
 *   [December 04, 2026: Google Gemini2_5Pro Takes the Crown](daily_digest/20261204.md) ([中文版](daily_digest/20261204_CN.md))

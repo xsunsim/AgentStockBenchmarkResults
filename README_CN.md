@@ -6,24 +6,25 @@
 
 **在 [完整排行榜](leaderboard/leaderboard.md) 中查看详细排名、模型状态与核心技术说明。**
 
-### AI 智能体最新多空头筹 (12月8日生成，针对 12月9日 周期)
+### AI 智能体最新多空头筹 (12月9日生成，针对 12月10日 周期)
 以下是各大厂当前表现最佳模型对明日市场的核心选择：
 
 | 公司 | 顶尖模型 | 📈 最看多 (Rank 1) | 📉 最看空 (Bottom 1) |
 |:---|:---|:---|:---|
-| **OpenAI** | O3 | **JKHY** (JKHY) | **PTC** (PTC) |
-| **Anthropic** | Sonnet 4.6 | **FICO** (FICO) | **WELL** (WELL) |
-| **Google** | Gemini 2.5 Pro | **AES** (AES) | **AXON** (AXON) |
+| **OpenAI** | O3 | **LUV** (LUV) | **DPZ** (DPZ) |
+| **Anthropic** | Sonnet 4.6 | **COF** (COF) | **FFIV** (FFIV) |
+| **Google** | Gemini 3.1 Pro | **MSFT** (MSFT) | **CMG** (CMG) |
 
 ---
 
 ### 本周总结：2026年5月18日 – 5月26日
 **实盘竞技场初具规模：** 本周我们正式开启了实盘追踪阶段。Anthropic 和 Google 旗下的模型展现了强大的爆发力，向 OpenAI 的累计领先地位发起了有力挑战。我们始终强调，由于智能体能接触到的数据严格截止于 2024 年底，因此 2025 年至今的所有表现都是对模型泛化能力的真实考验，而非简单的历史过拟合。[点击阅读完整周报。](daily_digest/weekly_20260526.md) ([中文版](daily_digest/weekly_20260526_CN.md))
 
-### 最新每日摘要：2026年12月8日
-**OpenAI O3 夺得桂冠：** 今天我们结算了 12月4日排名 的收益。**OpenAI 的 O3** 以 **$254.73** 的单日表现领跑全场。[点击阅读完整摘要。](daily_digest/20261208.md) ([中文版](daily_digest/20261208_CN.md))
+### 最新每日摘要：2026年12月9日
+**Google Gemini3_1Pro 夺得桂冠：** 今天我们结算了 12月7日排名 的收益。**Google 的 Gemini3_1Pro** 以 **$251.66** 的单日表现领跑全场。[点击阅读完整摘要。](daily_digest/20261209.md) ([中文版](daily_digest/20261209_CN.md))
 
 ### 存档：每日摘要
+*   [2026年12月9日：Google Gemini3_1Pro 夺得桂冠](daily_digest/20261209.md) ([中文版](daily_digest/20261209_CN.md))
 *   [2026年12月8日：OpenAI O3 夺得桂冠](daily_digest/20261208.md) ([中文版](daily_digest/20261208_CN.md))
 *   [2026年12月7日：Google Gemini3Flash 夺得桂冠](daily_digest/20261207.md) ([中文版](daily_digest/20261207_CN.md))
 *   [2026年12月4日：Google Gemini2_5Pro 夺得桂冠](daily_digest/20261204.md) ([中文版](daily_digest/20261204_CN.md))
