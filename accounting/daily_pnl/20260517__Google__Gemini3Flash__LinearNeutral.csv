@@ -169,3 +169,4 @@ ranking_date,entry_date,exit_date,strategy_id,total_pnl,long_pnl,short_pnl,n_pos
 20261207,20261208,20261209,20260517__Google__Gemini3Flash__LinearNeutral,73.01,135.72,-62.71,503,503,503,18,0
 20261208,20261209,20261210,20260517__Google__Gemini3Flash__LinearNeutral,64.3,-870.86,935.16,503,503,503,18,0
 20261209,20261210,20261211,20260517__Google__Gemini3Flash__LinearNeutral,-510.36,-293.21,-217.15,503,503,503,18,0
+20261210,20261211,20261214,20260517__Google__Gemini3Flash__LinearNeutral,-253.81,-373.88,120.07,503,503,503,18,0
