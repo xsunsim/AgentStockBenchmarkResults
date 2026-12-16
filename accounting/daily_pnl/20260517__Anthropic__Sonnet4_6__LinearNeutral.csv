@@ -171,3 +171,4 @@ ranking_date,entry_date,exit_date,strategy_id,total_pnl,long_pnl,short_pnl,n_pos
 20261209,20261210,20261211,20260517__Anthropic__Sonnet4_6__LinearNeutral,-338.0,-292.25,-45.75,503,503,503,18,0
 20261210,20261211,20261214,20260517__Anthropic__Sonnet4_6__LinearNeutral,-59.5,-272.41,212.91,503,503,503,18,0
 20261211,20261214,20261215,20260517__Anthropic__Sonnet4_6__LinearNeutral,-129.23,-464.99,335.76,503,503,503,18,0
+20261214,20261215,20261216,20260517__Anthropic__Sonnet4_6__LinearNeutral,-297.33,108.1,-405.43,503,503,503,18,0
