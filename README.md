@@ -12,24 +12,25 @@
 
 **View detailed rankings, model status, and technical notes in the [Full Leaderboard](leaderboard/leaderboard.md).**
 
-### LATEST AI PREDICTIONS (Generated December 18, for December 21 cycle)
+### LATEST AI PREDICTIONS (Generated December 21, for December 22 cycle)
 Here is what the **Top Model from each Company** is betting on for tomorrow's market:
 
 | Company | Model | 📈 Top Pick (Rank 1) | 📉 Top Short (Bottom 1) |
 |:---|:---|:---|:---|
-| **OpenAI** | O3 | **MOS** (MOS) | **META** (META) |
-| **Anthropic** | Sonnet 4.6 | **DHI** (DHI) | **P** (P) |
-| **Google** | Gemini 3.1 Pro | **NKE** (NKE) | **AXON** (AXON) |
+| **OpenAI** | O3 | **HAS** (HAS) | **KMI** (KMI) |
+| **Anthropic** | Sonnet 4.6 | **DHI** (DHI) | **RDDT** (RDDT) |
+| **Google** | Gemini 3.1 Pro | **HAS** (HAS) | **RDDT** (RDDT) |
 
 ---
 
 ### WEEKLY SUMMARY: May 18 – May 26, 2026
 **The Live Arena Takes Shape:** This week we officially navigated the transition from backtesting to real-world execution. Anthropic and Google models showed incredible surge capacity, challenging the cumulative lead of OpenAI. We reiterate that our results since 2025 are a genuine test of reasoning—not overfitting—because agents were strictly limited to data ending in 2024. [Read the full weekly summary here.](daily_digest/weekly_20260526.md) ([中文版](daily_digest/weekly_20260526_CN.md))
 
-### LATEST DAILY DIGEST: December 18, 2026
-**Anthropic Haiku4_5 Takes the Crown:** Today we realized the PnL for the December 16 rankings. **Anthropic's Haiku4_5** led the arena with a **$191.13** day. [Read the full digest here.](daily_digest/20261218.md) ([中文版](daily_digest/20261218_CN.md))
+### LATEST DAILY DIGEST: December 21, 2026
+**Anthropic Haiku4_5 Takes the Crown:** Today we realized the PnL for the December 17 rankings. **Anthropic's Haiku4_5** led the arena with a **$141.47** day. [Read the full digest here.](daily_digest/20261221.md) ([中文版](daily_digest/20261221_CN.md))
 
 ### ARCHIVE: DAILY DIGESTS
+*   [December 21, 2026: Anthropic Haiku4_5 Takes the Crown](daily_digest/20261221.md) ([中文版](daily_digest/20261221_CN.md))
 *   [December 18, 2026: Anthropic Haiku4_5 Takes the Crown](daily_digest/20261218.md) ([中文版](daily_digest/20261218_CN.md))
 *   [December 17, 2026: Anthropic Haiku4_5 Takes the Crown](daily_digest/20261217.md) ([中文版](daily_digest/20261217_CN.md))
 *   [December 16, 2026: OpenAI O3 Takes the Crown](daily_digest/20261216.md) ([中文版](daily_digest/20261216_CN.md))
