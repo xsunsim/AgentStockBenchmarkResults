@@ -12,24 +12,25 @@
 
 **View detailed rankings, model status, and technical notes in the [Full Leaderboard](leaderboard/leaderboard.md).**
 
-### LATEST AI PREDICTIONS (Generated December 24, for December 25 cycle)
+### LATEST AI PREDICTIONS (Generated December 28, for December 29 cycle)
 Here is what the **Top Model from each Company** is betting on for tomorrow's market:
 
 | Company | Model | 📈 Top Pick (Rank 1) | 📉 Top Short (Bottom 1) |
 |:---|:---|:---|:---|
-| **OpenAI** | O3 | **HOOD** (HOOD) | **ESS** (ESS) |
-| **Anthropic** | Sonnet 4.6 | **ARE** (ARE) | **UHS** (UHS) |
-| **Google** | Gemini 3.1 Pro | **TER** (TER) | **GNRC** (GNRC) |
+| **OpenAI** | O3 | **NCLH** (NCLH) | **ESS** (ESS) |
+| **Anthropic** | Sonnet 4.6 | **ARE** (ARE) | **VMRK** (VMRK) |
+| **Google** | Gemini 3.1 Pro | **MRNA** (MRNA) | **LULU** (LULU) |
 
 ---
 
 ### WEEKLY SUMMARY: May 18 – May 26, 2026
 **The Live Arena Takes Shape:** This week we officially navigated the transition from backtesting to real-world execution. Anthropic and Google models showed incredible surge capacity, challenging the cumulative lead of OpenAI. We reiterate that our results since 2025 are a genuine test of reasoning—not overfitting—because agents were strictly limited to data ending in 2024. [Read the full weekly summary here.](daily_digest/weekly_20260526.md) ([中文版](daily_digest/weekly_20260526_CN.md))
 
-### LATEST DAILY DIGEST: December 24, 2026
-**Google Gemini2_5Pro Takes the Crown:** Today we realized the PnL for the December 22 rankings. **Google's Gemini2_5Pro** led the arena with a **$79.71** day. [Read the full digest here.](daily_digest/20261224.md) ([中文版](daily_digest/20261224_CN.md))
+### LATEST DAILY DIGEST: December 28, 2026
+**Google Gemini3_1Pro Takes the Crown:** Today we realized the PnL for the December 23 rankings. **Google's Gemini3_1Pro** led the arena with a **$118.91** day. [Read the full digest here.](daily_digest/20261228.md) ([中文版](daily_digest/20261228_CN.md))
 
 ### ARCHIVE: DAILY DIGESTS
+*   [December 28, 2026: Google Gemini3_1Pro Takes the Crown](daily_digest/20261228.md) ([中文版](daily_digest/20261228_CN.md))
 *   [December 24, 2026: Google Gemini2_5Pro Takes the Crown](daily_digest/20261224.md) ([中文版](daily_digest/20261224_CN.md))
 *   [December 23, 2026: Anthropic Haiku4_5 Takes the Crown](daily_digest/20261223.md) ([中文版](daily_digest/20261223_CN.md))
 *   [December 22, 2026: Google Gemini2_5Pro Takes the Crown](daily_digest/20261222.md) ([中文版](daily_digest/20261222_CN.md))
