@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "artifact_date": "20261229",
+  "generated_at_utc": "2026-12-29T23:29:19+00:00",
+  "artifacts": [
+    {
+      "path": "accounting/metrics/20261229.csv",
+      "bytes": 1394,
+      "sha256": "8092defc76a01b1466220ca95cc8d0398fd458f4360c88666b5e4654ed9bccd2"
+    },
+    {
+      "path": "data/raw/daily/20261229.csv",
+      "bytes": 46250,
+      "sha256": "22ebead693cddb242702deaa89d07bd96508d1a9954faf8e7a9ab8e6da15e296"
+    },
+    {
+      "path": "data/universe/20261229.txt",
+      "bytes": 2112,
+      "sha256": "c70349e2833b5d86c46405ef8a98be4c838e6caef9e45143b0106e453cec928d"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Anthropic__Haiku4_5__LinearNeutral.csv",
+      "bytes": 98796,
+      "sha256": "f02825341180fab7e686d16331fac9fb9758ec6aa3de35d440f58a2f79c1bef8"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Anthropic__Opus4_6__LinearNeutral.csv",
+      "bytes": 97874,
+      "sha256": "5f0955983634e9f00e98f9e87ce1fe43eabf75da959aaf3ed6ea4505b8e3a9e2"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Anthropic__Opus4_7__LinearNeutral.csv",
+      "bytes": 97868,
+      "sha256": "0bc4dbd1950812b02633afed3275ff1c175286068a0bb017ae9cb92ce7789a22"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Anthropic__Opus4_8__LinearNeutral.csv",
+      "bytes": 97910,
+      "sha256": "0ced7753d124e3dbdb185deabe66d4b88358268b1057507ee19e5b931cf868a3"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Anthropic__Sonnet4_6__LinearNeutral.csv",
+      "bytes": 98882,
+      "sha256": "8afa2f8adb59aec685f47f6c316ac0940f840b9a3e1217dbf480441c6f028406"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Google__Gemini2_5Flash__LinearNeutral.csv",
+      "bytes": 99870,
+      "sha256": "1b78346773dbd9d357cac515a158124f9f9dc6c2b3ddee734abd62961b5e60c3"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Google__Gemini2_5Pro__LinearNeutral.csv",
+      "bytes": 98617,
+      "sha256": "35bf3cef7a530faf50f589ea3ab0ec9db01b1f367030b7a29dcfc580613978f5"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Google__Gemini3Flash__LinearNeutral.csv",
+      "bytes": 98839,
+      "sha256": "ae2d9fde395957384fd529ee44cbba4af50bb76922cc0ce24cc2f46a2bbec924"
+    },
+    {
+      "path": "portfolios/20261229/20260517__Google__Gemini3_1Pro__LinearNeutral.csv",
+      "bytes": 98862,
+      "sha256": "41cbf968d17c1f8548c616cd2b8bb9e27cfe7bcf3b6533aff7e0bc8580b1114f"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__GPT4o__LinearNeutral.csv",
+      "bytes": 95369,
+      "sha256": "9c3a5b6fbcbe1ec9fff6e6e61a16f34364040fd6f4c6787468d9506abcaccbfc"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__GPT5_3_Codex__LinearNeutral.csv",
+      "bytes": 98869,
+      "sha256": "a72ae92feb2053c8387f61aced8ac9b28ee9bafee480b6b2e9d70b6a8c5036f9"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__GPT5_4__LinearNeutral.csv",
+      "bytes": 95864,
+      "sha256": "c5784e7710a6d3de0b0b67fe44171e3192cc313a6ba083300430b0d0491725bf"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__GPT5_4_mini__LinearNeutral.csv",
+      "bytes": 98363,
+      "sha256": "6bde6f4bc4d15b55f6c2c432d9243afa6d9b9d9273e4ce23baad472f21abf9ac"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__GPT5_5__LinearNeutral.csv",
+      "bytes": 95860,
+      "sha256": "535014f627cd14df5d6957465431ea2ffd5e2f30430ff3171afc023c6847ad12"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__O3__LinearNeutral.csv",
+      "bytes": 93840,
+      "sha256": "24980f28f2db52c85ada31eabb9c996f1c1665a44cbecffe1c0f48fc6ad380b9"
+    },
+    {
+      "path": "portfolios/20261229/20260517__OpenAI__O4_mini__LinearNeutral.csv",
+      "bytes": 96384,
+      "sha256": "f929c7ec831ab4c0c2e58ba97a61b5ca3cb3d8820e968e10c052e65bb4bfea23"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Haiku4_5__LinearNeutral.csv",
+      "bytes": 58210,
+      "sha256": "a6eb4484ce3305aa563ec3a0513d87a3fbee335760502a49e6287e06749e88c3"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Haiku4_5__LinearNeutral.meta.json",
+      "bytes": 451,
+      "sha256": "2acf5d142b366e14f8a48610bb2a223af2c34eaf0405c88cf9e97b8f1ac74067"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_6__LinearNeutral.csv",
+      "bytes": 60415,
+      "sha256": "8ae0bc35c433814a191ce0a3410eccdac3b9aeb0139b0be76c84444120bee318"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_6__LinearNeutral.meta.json",
+      "bytes": 449,
+      "sha256": "e6597064c081c706f1ef1dfc23446a47473933ca5f336b3f3f45688d4f1cb51e"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_7__LinearNeutral.csv",
+      "bytes": 60434,
+      "sha256": "bcea0be36543e62a7d2ebedbfeb4da9678bcddb16fe2bba7bf344c4c1d819f25"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_7__LinearNeutral.meta.json",
+      "bytes": 449,
+      "sha256": "0d6ad311f3de68e4e3487a3700693b8637e2786445dfa96a2341808ed7054fee"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_8__LinearNeutral.csv",
+      "bytes": 60348,
+      "sha256": "0a9cac838c0a5b03554ee200f8c0cacd35ed14ca7ff9183b01dfd4e7bc56b375"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Opus4_8__LinearNeutral.meta.json",
+      "bytes": 449,
+      "sha256": "faf69736c5ddce28cdb88056a2ba6bc337be4ae617f6c5caa1c524de2de82e87"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Sonnet4_6__LinearNeutral.csv",
+      "bytes": 62512,
+      "sha256": "c95e7a44c57af8b36b05a52140ddb1b33c9043da92dd332cdc642984074a5729"
+    },
+    {
+      "path": "rankings/20261229/20260517__Anthropic__Sonnet4_6__LinearNeutral.meta.json",
+      "bytes": 453,
+      "sha256": "36cadb5a365f15d12c045e787a49154d9172382af058df58fa5b1bdb323c894e"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini2_5Flash__LinearNeutral.csv",
+      "bytes": 64587,
+      "sha256": "a75daaafe03ba216bb6ffcc62453fe9e637ccb3b961b405efd5e98f7a661e467"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini2_5Flash__LinearNeutral.meta.json",
+      "bytes": 457,
+      "sha256": "25d9f5ad257154f7ae88f33c4c2e928bc1359b51ba6c1dd6db23a251e2cbf392"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini2_5Pro__LinearNeutral.csv",
+      "bytes": 62238,
+      "sha256": "ab7cfe4cce5bb1ce353bfcd5d608c42a0cd9518369c3a218299d913c1a0fd211"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini2_5Pro__LinearNeutral.meta.json",
+      "bytes": 453,
+      "sha256": "79706823e0e21ca510160d1836949f7668bbfb2caa2675699c28484b94da2923"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini3Flash__LinearNeutral.csv",
+      "bytes": 62473,
+      "sha256": "453dfc659042b3e5e6e4d345bccb554d65b1e1a90eef5649bf8388f8edaf0e19"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini3Flash__LinearNeutral.meta.json",
+      "bytes": 453,
+      "sha256": "d6bc891f687fd4ac4f241a4ea199712d7db3be962d72d69c2d198e7c136cdbcb"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini3_1Pro__LinearNeutral.csv",
+      "bytes": 62356,
+      "sha256": "23646754bc78cf42677e3e7a7a13a69daf11446b110b9682484adf14aefd04f9"
+    },
+    {
+      "path": "rankings/20261229/20260517__Google__Gemini3_1Pro__LinearNeutral.meta.json",
+      "bytes": 453,
+      "sha256": "7848cd90aaad09b4b58f811a780f0af1b949791d86e9cc65ed0f1e9863123f26"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT4o__LinearNeutral.csv",
+      "bytes": 55150,
+      "sha256": "48cd7fac9ba826af0a27768a7f4bfcf54790ddced40f26b5c02f903973e384e3"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT4o__LinearNeutral.meta.json",
+      "bytes": 439,
+      "sha256": "9f4285b7a40f5a59f1c8128d0031ae44ef3c51d4460ba1b81ecf027d6e1096a8"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_3_Codex__LinearNeutral.csv",
+      "bytes": 62379,
+      "sha256": "a8452f3dfd0174dad2eeef1c1748f1453e07e9c161f05b424b39c63e6d3797ef"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_3_Codex__LinearNeutral.meta.json",
+      "bytes": 453,
+      "sha256": "bd3d03c83b54d4fd7f5cd3ac346c6ad03b09757d0f4714e9a087f693206496aa"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_4__LinearNeutral.csv",
+      "bytes": 56100,
+      "sha256": "c732c944fdb710ced887bcc6ea23ed932ddf80408a9489724ea592de45f47c7a"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_4__LinearNeutral.meta.json",
+      "bytes": 441,
+      "sha256": "e718d357ab6891516ca306572c8467827294898fa44bfb9daa8870fb24307ff4"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_4_mini__LinearNeutral.csv",
+      "bytes": 61314,
+      "sha256": "3e2fd7e8703c96ba6151564b424df321e61c45cbb185587900a3a1ecdf0fb050"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_4_mini__LinearNeutral.meta.json",
+      "bytes": 451,
+      "sha256": "3d960e5c803c5e689823ab3b2c59a6dac2129cee0ce4f8ae6ba0c2299bce4183"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_5__LinearNeutral.csv",
+      "bytes": 56255,
+      "sha256": "fc170b274c9d6609ee3e796565e9d81246a90bbfe29adeab7853561a4acc1ac7"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__GPT5_5__LinearNeutral.meta.json",
+      "bytes": 441,
+      "sha256": "e2e33fc4d1fe5c5723a049e5e141d6e4e3b31305198fa62f85acadfa956727e8"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__O3__LinearNeutral.csv",
+      "bytes": 51904,
+      "sha256": "12615b37bee74e5b8b7e6fe92952b108bc820287536672378e1dfc50e48a9fa4"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__O3__LinearNeutral.meta.json",
+      "bytes": 433,
+      "sha256": "523466be58be56638dc05f8de5537d0ea5f75b03909bfb314b6007035a0b5598"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__O4_mini__LinearNeutral.csv",
+      "bytes": 57249,
+      "sha256": "51bc7b64fbfd595e8355748ae65693b502d22c9db25952761472a08dca00347b"
+    },
+    {
+      "path": "rankings/20261229/20260517__OpenAI__O4_mini__LinearNeutral.meta.json",
+      "bytes": 443,
+      "sha256": "b2a4d468d6b26c77dd5167ae98196525384e7236caa1ccb1bc7f6e4218d13987"
+    },
+    {
+      "path": "rankings/20261229/run_report.json",
+      "bytes": 907,
+      "sha256": "5da2080c3ec608a9103016b1ab62f4e5e0707b5122ee1c268f310d09fb6dbc36"
+    }
+  ]
+}
